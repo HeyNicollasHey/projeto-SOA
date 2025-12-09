@@ -44,7 +44,7 @@ Write-Host ""
 # -----------------------------
 # 3. Health Checks (UP/DOWN)
 # -----------------------------
-Write-Host "3. Health checks:"
+Write-Host "3. Health checks do sistema:"
 
 $health = Invoke-RestMethod "http://localhost:9090/api/v1/query?query=up"
 
