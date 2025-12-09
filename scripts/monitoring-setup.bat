@@ -1,7 +1,5 @@
 @echo off
-echo ====================================
-echo    CONFIGURACAO DE MONITORAMENTO
-echo ====================================
+echo    Configuracao De Monitoramento
 
 echo.
 echo 1. Verificando servicos de monitoramento...
@@ -12,12 +10,9 @@ echo.
 echo 2. Configurando Grafana...
 powershell -ExecutionPolicy Bypass -File scripts/setup-grafana.ps1
 
-echo 2b. Importando dashboard para Grafana...
-powershell -ExecutionPolicy Bypass -File scripts/import-dashboard.ps1
-
 echo.
 echo 3. Verificando metricas no Prometheus...
-powershell -ExecutionPolicy Bypass -File scripts/check-prometheus.ps1
+powershell -ExecutionPolicy Bypass -File scripts/check-metrics.ps1
 
 echo.
 echo 4. URLs de Monitoramento:

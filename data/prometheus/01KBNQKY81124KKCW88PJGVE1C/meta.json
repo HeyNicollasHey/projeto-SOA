@@ -1,0 +1,18 @@
+{
+	"ulid": "01KBNQKY81124KKCW88PJGVE1C",
+	"minTime": 1764871326417,
+	"maxTime": 1764878400000,
+	"stats": {
+		"numSamples": 10982,
+		"numFloatSamples": 10982,
+		"numSeries": 1029,
+		"numChunks": 1029
+	},
+	"compaction": {
+		"level": 1,
+		"sources": [
+			"01KBNQKY81124KKCW88PJGVE1C"
+		]
+	},
+	"version": 1
+}
