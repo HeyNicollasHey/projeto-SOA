@@ -1,0 +1,18 @@
+{
+	"ulid": "01KBP2AK8VHZTCZPTH056VMW6A",
+	"minTime": 1764887230378,
+	"maxTime": 1764892800000,
+	"stats": {
+		"numSamples": 25743,
+		"numFloatSamples": 25743,
+		"numSeries": 1029,
+		"numChunks": 1029
+	},
+	"compaction": {
+		"level": 1,
+		"sources": [
+			"01KBP2AK8VHZTCZPTH056VMW6A"
+		]
+	},
+	"version": 1
+}
